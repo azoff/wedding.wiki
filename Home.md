@@ -1,1 +1,1 @@
-Welcome to the wedding wiki!
+Use the links to the right for individual sections.
