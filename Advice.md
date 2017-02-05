@@ -6,6 +6,7 @@ This is a compilation of all the advice we've been given.
 - Think twice about taking money
   - Make sure that contributors understand that money doesn't equal control
   - Ask for a lump sum of cash, and add it to your budget
+  - If covering a particular line item, work out a budget together, but manage the implementation yourself
 
 ## Planning
 - Being on top of planning avoids unwanted help and cost
