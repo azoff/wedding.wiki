@@ -11,6 +11,7 @@ This is a compilation of all the advice we've been given.
 ## Planning
 - Being on top of planning avoids unwanted help and cost
 - If using a professional planner you need maniacal vigilance. 
+- However, if you can afford a planner, it'll only make your life easier.
 - A full-time planner can be really useful for destination weddings
   - They can give you access to venues that you normally couldn't get 
 - If you're considering hiring a day-of/week-of planner, start looking for them as soon as you lock down the date.
