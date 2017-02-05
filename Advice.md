@@ -3,6 +3,9 @@ This is a compilation of all the advice we've been given.
 ## Budget
 - Never, ever, tell anyone what your actual budget is
 - Always give a number that is 30 to 40% lower than what your actual budget is
+- Think twice about taking money
+  - Make sure that contributors understand that money doesn't equal control
+  - Ask for a lump sum of cash, and add it to your budget
 
 ## Planning
 - Being on top of planning avoids unwanted help and cost
