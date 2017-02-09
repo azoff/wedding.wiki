@@ -8,6 +8,16 @@ This is a compilation of all the advice we've been given.
   - Ask for a lump sum of cash, and add it to your budget
   - If covering a particular line item, work out a budget together, but manage the implementation yourself
 
+## Vendors
+- Be skeptical, but don't discount venue advice. They know the venue well and they can offer great suggestions.
+- If you can swing it, get vendors to give you an estimate BEFORE you give them a budget range. 
+- Try to get estimates from 2-3 vendors minimum.
+- Never assume anything is included ; always have it in writing.
+- Have a back-up.
+- For non-reputable vendors, try to keep the deposit to a minimum
+- Be careful when booking a vendor ; newer vendors with really low bids could signal a scam or a company that's going out of business
+- Never assume a bid from a vendor includes people onsite, unless it explicitly says it does.
+
 ## Planning
 - Being on top of planning avoids unwanted help and cost
 - If using a professional planner you need maniacal vigilance. 
