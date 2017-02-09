@@ -17,6 +17,7 @@ This is a compilation of all the advice we've been given.
 - For non-reputable vendors, try to keep the deposit to a minimum
 - Be careful when booking a vendor ; newer vendors with really low bids could signal a scam or a company that's going out of business
 - Never assume a bid from a vendor includes people onsite, unless it explicitly says it does.
+- Get a contract
 
 ## Planning
 - Being on top of planning avoids unwanted help and cost
