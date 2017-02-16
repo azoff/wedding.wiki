@@ -31,3 +31,4 @@ This is a compilation of all the advice we've been given.
 
 ## Roles
 - Men have a psychological advantage when it comes to negotiation with vendors
+- Getting certified to become a pastor and to become an officiant are two different steps
