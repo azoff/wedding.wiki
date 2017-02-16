@@ -18,6 +18,7 @@ This is a compilation of all the advice we've been given.
 - Be careful when booking a vendor ; newer vendors with really low bids could signal a scam or a company that's going out of business
 - Never assume a bid from a vendor includes people onsite, unless it explicitly says it does.
 - Get a contract
+- Use the MC introduction at the end of cocktail hour to convey our new names (and transition to dinner)
 
 ## Planning
 - Being on top of planning avoids unwanted help and cost
@@ -26,6 +27,7 @@ This is a compilation of all the advice we've been given.
 - A full-time planner can be really useful for destination weddings
   - They can give you access to venues that you normally couldn't get 
 - If you're considering hiring a day-of/week-of planner, start looking for them as soon as you lock down the date.
+- Write first draft of vows early
 
 ## Roles
 - Men have a psychological advantage when it comes to negotiation with vendors
